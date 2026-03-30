@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar HTML - Kumpulan Tag</title>
+
+    <!-- Tag dari Bab 9 -->
+    <base href="#">
+    <link rel="stylesheet" href="#">
+    <style>
+        body { font-family: Arial; }
+    </style>
+    <script>
+        console.log("Belajar HTML");
+    </script>
+    <noscript>Browser tidak mendukung JavaScript</noscript>
+</head>
+<body>
+
+    <!-- BAB 2: TAG DASAR -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <p>Ini paragraf</p>
+    Baris 1<br>Baris 2
+    <hr>
+    <!-- Ini komentar -->
+
+    <!-- BAB 3: FORMATTING -->
+    <b>Tebal</b><br>
+    <strong>Penting</strong><br>
+    <i>Miring</i><br>
+    <em>Ditekankan</em><br>
+    <mark>Highlight</mark><br>
+    <small>Kecil</small><br>
+    <del>Dihapus</del><br>
+    <ins>Disisipkan</ins><br>
+    H<sub>2</sub>O<br>
+    x<sup>2</sup><br>
+    <code>print()</code><br>
+    <pre>Teks preformatted</pre>
+    <kbd>Ctrl + C</kbd><br>
+    <var>x</var><br>
+    <samp>Error</samp>
+
+    <!-- BAB 4: LIST -->
+    <ul>
+        <li>Item UL</li>
+    </ul>
+
+    <ol>
+        <li>Item OL</li>
+    </ol>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Markup Language</dd>
+    </dl>
+
+    <!-- BAB 5: LINK -->
+    <nav>
+        <a href="#">Link</a>
+    </nav>
+
+    <!-- BAB 6: TABEL -->
+    <table border="1">
+        <caption>Contoh Tabel</caption>
+        <colgroup>
+            <col span="2">
+        </colgroup>
+        <thead>
+            <tr>
+                <th>Header</th>
+                <th>Header</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Data</td>
+                <td>Data</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Footer</td>
+                <td>Footer</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <!-- BAB 7: FORM -->
+    <form action="#">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama"><br><br>
+
+        <textarea></textarea><br><br>
+
+        <select>
+            <optgroup label="Pilihan">
+                <option value="1">Satu</option>
+            </optgroup>
+        </select><br><br>
+
+        <fieldset>
+            <legend>Info</legend>
+            <input type="checkbox"> Pilih
+        </fieldset><br>
+
+        <datalist id="list">
+            <option value="Data1">
+        </datalist>
+
+        <input list="list"><br><br>
+
+        <output>Hasil</output><br><br>
+
+        <button type="submit">Kirim</button>
+    </form>
+
+    <!-- BAB 8: MEDIA -->
+    <img src="image.jpg" alt="gambar">
+
+    <figure>
+        <img src="image.jpg">
+        <figcaption>Caption</figcaption>
+    </figure>
+
+    <picture>
+        <source srcset="image.jpg">
+        <img src="image.jpg">
+    </picture>
+
+    <map name="map">
+        <area shape="rect" coords="0,0,100,100">
+    </map>
+
+    <audio controls>
+        <source src="audio.mp3">
+    </audio>
+
+    <video controls>
+        <source src="video.mp4">
+        <track src="subtitle.vtt">
+    </video>
+
+    <!-- BAB 10: ADVANCED -->
+    <details>
+        <summary>Klik</summary>
+        Isi detail
+    </details>
+
+    <dialog open>Dialog</dialog>
+
+    <progress value="70" max="100"></progress><br>
+    <meter value="6" max="10"></meter><br>
+
+    <blockquote>Kutipan panjang</blockquote>
+    <q>Kutipan pendek</q><br>
+    <cite>Judul Buku</cite><br>
+    <abbr title="HyperText Markup Language">HTML</abbr><br>
+    <address>Alamat</address><br>
+    <time datetime="2024-01-01">1 Jan</time><br>
+    <data value="1">Satu</data><br>
+
+    <bdi>نص</bdi><br>
+    <bdo dir="rtl">Teks</bdo><br>
+
+    <ruby>
+        漢 <rt>Kan</rt>
+        <rp>(</rp>ji<rp>)</rp>
+    </ruby><br>
+
+    Long<wbr>Word
+
+</body>
+</html>
